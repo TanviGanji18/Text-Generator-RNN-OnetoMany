@@ -126,6 +126,4 @@ love is more than words can tell...
 ---
 
 ## Author
-
-**One-to-Many RNN Text Generator**  
-Developed as a Deep Learning practical project using **SimpleRNN**, **TensorFlow**, and **Streamlit**.
+Tanvi Ganji
